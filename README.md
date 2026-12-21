@@ -6,7 +6,7 @@
 
 Skills are folders of instructions (a SKILL.md plus optional scripts) that teach Claude and other agents how to do a specific job well. Most follow the open Agent Skills format, so they also work in Codex, Cursor, Gemini CLI and other agents. This list groups the most useful open-source skills by what they help you do.
 
-**61 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**63 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -86,6 +86,7 @@ Packs with many skills, agents and commands in one install.
 
 - [seed-skill](https://github.com/karthikrshet/seed-skill) - 13 Claude skills for founders raising a seed round: market sizing, financials, pitch deck and investor outreach.
 - [x-agent-kit](https://github.com/karthikrshet/x-agent-kit) - X (Twitter) growth skills and agents with a daily autopilot.
+- [Career-Agents](https://github.com/karthikrshet/Career-Agents) - Open-source career OS with 167 agents, an MCP server and job search, ATS and interview tools.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for CRO, copywriting, SEO and analytics.
 - [claude-seo](https://github.com/AgriciDaniel/claude-seo) - SEO skill with sub-skills and sub-agents for technical SEO and content.
 - [ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) - Marketing suite of skills with parallel subagents.
@@ -136,6 +137,7 @@ Official skills from product companies.
 - [context-mode](https://github.com/mksglu/context-mode) - Keeps tool output out of the context window.
 - [claude-mem](https://github.com/thedotmack/claude-mem) - Persistent memory across agent sessions.
 - [claude-devtools](https://github.com/matt1398/claude-devtools) - Inspect session logs, tool calls and token usage.
+- [tokray](https://github.com/karthikrshet/tokray) - Finds wasted tokens and prompt-cache misses in Claude Code, Codex, Gemini CLI and OpenCode.
 
 **[Back to top](#contents)**
 
