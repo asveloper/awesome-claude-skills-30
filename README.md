@@ -6,7 +6,7 @@
 
 Skills are folders of instructions (a SKILL.md plus optional scripts) that teach Claude and other agents how to do a specific job well. Most follow the open Agent Skills format, so they also work in Codex, Cursor, Gemini CLI and other agents. This list groups the most useful open-source skills by what they help you do.
 
-**64 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**65 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -46,6 +46,7 @@ Packs with many skills, agents and commands in one install.
 - [claude-code-templates](https://github.com/davila7/claude-code-templates) - Registry and CLI for Claude Code agents, commands, skills, hooks and MCPs.
 - [saarthi](https://github.com/karthikrshet/saarthi) - Coding-agent harness with 81 agents, 174 skills, 102 commands and hooks.
 - [buildwithclaude](https://github.com/davepoon/buildwithclaude) - Hub for finding Claude skills, agents, commands, hooks and plugins.
+- [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) - Turns Claude Code into a game studio with 49 agents and 75 workflow skills.
 
 **[Back to top](#contents)**
 
