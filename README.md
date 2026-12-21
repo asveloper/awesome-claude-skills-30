@@ -6,7 +6,7 @@
 
 Skills are folders of instructions (a SKILL.md plus optional scripts) that teach Claude and other agents how to do a specific job well. Most follow the open Agent Skills format, so they also work in Codex, Cursor, Gemini CLI and other agents. This list groups the most useful open-source skills by what they help you do.
 
-**66 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**67 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -141,6 +141,7 @@ Official skills from product companies.
 - [claude-mem](https://github.com/thedotmack/claude-mem) - Persistent memory across agent sessions.
 - [claude-devtools](https://github.com/matt1398/claude-devtools) - Inspect session logs, tool calls and token usage.
 - [tokray](https://github.com/karthikrshet/tokray) - Finds wasted tokens and prompt-cache misses in Claude Code, Codex, Gemini CLI and OpenCode.
+- [arscontexta](https://github.com/agenticnotetaking/arscontexta) - Plugin that builds a personal knowledge system from a conversation.
 
 **[Back to top](#contents)**
 
