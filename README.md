@@ -6,7 +6,7 @@
 
 Skills are folders of instructions (a SKILL.md plus optional scripts) that teach Claude and other agents how to do a specific job well. Most follow the open Agent Skills format, so they also work in Codex, Cursor, Gemini CLI and other agents. This list groups the most useful open-source skills by what they help you do.
 
-**68 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**69 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -151,6 +151,7 @@ Official skills from product companies.
 - [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - Best practices from vibe coding to agentic engineering.
 - [claude-code-tips](https://github.com/ykdojo/claude-code-tips) - 45+ practical Claude Code tips.
 - [claude-howto](https://github.com/luongnv89/claude-howto) - Visual, example-driven Claude Code guide.
+- [my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) - Starter configuration and CLAUDE.md memory bank for Claude Code.
 
 **[Back to top](#contents)**
 
