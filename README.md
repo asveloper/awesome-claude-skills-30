@@ -6,7 +6,7 @@
 
 Skills are folders of instructions (a SKILL.md plus optional scripts) that teach Claude and other agents how to do a specific job well. Most follow the open Agent Skills format, so they also work in Codex, Cursor, Gemini CLI and other agents. This list groups the most useful open-source skills by what they help you do.
 
-**65 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**66 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -59,6 +59,7 @@ Packs with many skills, agents and commands in one install.
 - [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) - Compound Engineering plugin for Claude Code, Codex and Cursor.
 - [cc-sdd](https://github.com/gotalab/cc-sdd) - Spec-driven development harness that turns approved specs into implementation.
 - [conductor](https://github.com/gemini-cli-extensions/conductor) - Spec-driven development plugin for coding agents.
+- [SocratiCode](https://github.com/giancarloerra/SocratiCode) - Local codebase intelligence with hybrid search and dependency graphs, as a plugin or MCP.
 
 **[Back to top](#contents)**
 
